@@ -10,84 +10,19 @@ I love building things, debugging production-level issues, experimenting with ne
 
 ---
 
-## 🌷 A little about me
 
-```text
-💻 Software Development
-🐛 Production Bug Fixing
-🧠 Problem Solving
-⚡ Backend & APIs
-🤖 AI / LLM Applications
-🔍 Debugging & System Thinking
-🧩 Data Structures & Algorithms
-🌸 Always learning something new
-```
 
-* 🚀 Keenly interested in **software development and real-world engineering**
-* 🐛 I enjoy hunting down **production-level bugs** and understanding their root cause
-* 🧩 Solved **300+ problems on LeetCode**
-* 🏗️ Interested in building software that is **scalable, reliable, and actually useful**
-* 🤖 Exploring **AI, LLMs, RAG, MCP & intelligent applications**
-* 🔧 I like understanding the *why* behind a solution, not just making it work
-* 🌱 Constantly learning, experimenting and improving
 
----
 
-## 🧠 My Problem-Solving Journey
 
-### `300+ LeetCode Problems Solved` 🎀
-
-I don't solve DSA problems just for the number.
-
-I use them to sharpen the way I approach problems:
-
-```text
-Understand
-   ↓
-Break the problem down
-   ↓
-Find patterns
-   ↓
-Think about edge cases
-   ↓
-Optimize
-   ↓
-Implement
-   ↓
-Debug
-   ↓
-Learn
-```
-
-**300+ problems and counting...** ✨
+**600+ problems and counting...** ✨
 
 > Every problem I couldn't solve immediately taught me something I didn't know before.
 
 ---
 
-## 🐛 I actually like debugging
 
-Production bugs are weirdly fun.
 
-Sometimes the problem is obvious.
-
-Sometimes it's:
-
-```text
-"It works on my machine." 🤡
-```
-
-And sometimes you spend 3 hours discovering that the actual problem was one missing condition somewhere deep in the system.
-
-I enjoy the process of:
-
-**Reproduce → Investigate → Trace → Identify → Fix → Test → Prevent**
-
-Because fixing the bug is only half the job.
-
-Understanding **why it happened in the first place** is what makes you a better developer.
-
----
 
 ## 🛠️ Tech I Work With
 
@@ -136,69 +71,7 @@ interests:
   - system design
 ```
 
-I especially enjoy projects where multiple pieces have to work together:
 
-**Frontend → Backend → APIs → Database → AI Services → Infrastructure**
-
-That's where software starts getting interesting. ✨
-
----
-
-## 💭 How I Think About Engineering
-
-```text
-A good developer:
-    makes things work.
-
-A great developer:
-    understands why they work.
-
-A better developer:
-    understands why they break.
-
-An even better developer:
-    builds systems that make breaking harder.
-```
-
-That's the kind of engineer I'm trying to become. 🌷
-
----
-
-## 📈 Currently Exploring
-
-* 🏗️ System Design & scalable architectures
-* 🤖 AI Engineering & LLM applications
-* 🔎 Retrieval-Augmented Generation
-* 🔌 Model Context Protocol (MCP)
-* ⚙️ Backend architecture
-* ☁️ Cloud & deployment
-* 🐳 Containers & infrastructure
-* 🧠 Advanced DSA
-* 🔧 Production debugging & reliability
-
----
-
-## 🌸 Beyond the Code
-
-I believe good software isn't just about writing more code.
-
-It's about:
-
-**clarity > complexity**
-
-**reliability > shortcuts**
-
-**understanding > memorizing**
-
-**shipping > endlessly planning**
-
-and occasionally...
-
-```text
-☕ + 🎧 + 💻 + 🌸 = productive coding session
-```
-
----
 
 ## 💌 Let's Connect
 
